@@ -25,4 +25,12 @@ fun main() {
         println("Nama pengguna: $name")
         println("Umur pengguna: $age")
     }
+
+    val newUser = User("Budi", 20).apply {
+        age = 21
+    }.also {
+        println("User berhasil dibuat: ${it.name}")
+    }
+
+    println("Umur baru: ${newUser.age}")
 }
