@@ -39,4 +39,13 @@ fun main() {
             10
         )
     )
+
+    val searchResult = homeDevices.find {
+        it.category == "Camera"
+    }
+
+    searchResult?.let {
+        println("Kamera ditemukan!")
+        println(it.diagnose())
+    }
 }
