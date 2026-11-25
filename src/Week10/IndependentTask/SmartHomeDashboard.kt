@@ -48,4 +48,8 @@ fun main() {
         println("Kamera ditemukan!")
         println(it.diagnose())
     }
+
+    with(homeDevices) {
+        println("Total perangkat: ${this.size}")
+    }
 }
