@@ -20,4 +20,9 @@ fun main() {
     }
 
     println("Isi list akhir: $numbers")
+
+    with(user) {
+        println("Nama pengguna: $name")
+        println("Umur pengguna: $age")
+    }
 }
