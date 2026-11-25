@@ -13,4 +13,11 @@ fun main() {
 
     println("Nama: ${user.name}")
     println("Umur: ${user.age}")
+
+    val numbers = mutableListOf(1, 2, 3).also {
+        println("Isi list awal: $it")
+        it.add(4)
+    }
+
+    println("Isi list akhir: $numbers")
 }
