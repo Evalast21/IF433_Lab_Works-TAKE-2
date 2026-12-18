@@ -1,4 +1,4 @@
-package oop_001_ataraxiaaria.week01.oop_00000148140_ataraxiaaria.week08.Guided2
+package oop_001_ataraxiaaria.week01.oop_00000148140_ataraxiaaria.week08
 
 class City(val name: String)
 class Address(val city: City?)

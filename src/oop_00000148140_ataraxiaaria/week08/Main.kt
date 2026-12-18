@@ -1,4 +1,4 @@
-package oop_001_ataraxiaaria.week01.oop_00000148140_ataraxiaaria.week08.Guided2
+package oop_001_ataraxiaaria.week01.oop_00000148140_ataraxiaaria.week08
 
 fun main() {
     println("=== TEST SAFE CALLS & ELVIS ===")
@@ -29,4 +29,8 @@ fun main() {
             println("Ditemukan teks: ${it.uppercase()}")
         }
     }
+
+    val someObject: Any = 100
+    val safeString = someObject as? String ?: "Unknown String"
+    println("Hasil cast + fallback: $safeString")
 }
